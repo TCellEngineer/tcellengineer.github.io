@@ -297,6 +297,21 @@ sup { font-size: .56em; }
   .nav-links a, .language-switch a { font-size: .8rem; }
   .language-switch a { padding-inline: 4px; }
 }
+@media (max-width: 400px) {
+  html[lang="en"] { scroll-padding-top: 94px; }
+  html[lang="en"] .site-nav {
+    grid-template-columns: 1fr auto;
+    height: auto;
+    padding-block: 9px;
+    row-gap: 7px;
+  }
+  html[lang="en"] .nav-links {
+    grid-row: 2;
+    grid-column: 1 / -1;
+    justify-content: center;
+    gap: 23px;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
