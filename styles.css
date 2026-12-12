@@ -311,6 +311,11 @@ sup { font-size: .56em; }
     justify-content: center;
     gap: 23px;
   }
+  html[lang="en"] .background .section-head {
+    align-items: start;
+    flex-direction: column;
+    gap: 10px;
+  }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
