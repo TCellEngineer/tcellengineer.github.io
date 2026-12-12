@@ -6,6 +6,9 @@
   <meta name="theme-color" content="#0b0815">
   <meta name="description" content="Xu Zhu（TCellEngineer）的个人主页。南京大学医学院博士生，关注 T 细胞抗原识别、CAR-T 细胞功能与肿瘤免疫。">
   <title>Xu Zhu · 个人主页</title>
+  <link rel="canonical" href="https://tcellengineer.github.io/">
+  <link rel="alternate" hreflang="zh-CN" href="https://tcellengineer.github.io/">
+  <link rel="alternate" hreflang="en" href="https://tcellengineer.github.io/en/">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
@@ -18,7 +21,13 @@
         <a href="#research">研究成果</a>
         <a href="#interests">兴趣</a>
       </div>
-      <a class="nav-profile" href="https://github.com/TCellEngineer" rel="me">GitHub</a>
+      <div class="nav-actions">
+        <div class="language-switch" role="group" aria-label="选择语言">
+          <a href="./" lang="zh-CN" aria-current="page">中文</a>
+          <a href="./en/" lang="en" hreflang="en" aria-label="English">EN</a>
+        </div>
+        <a class="nav-profile" href="https://github.com/TCellEngineer" rel="me">GitHub</a>
+      </div>
     </nav>
   </header>
 
@@ -70,41 +79,41 @@
         <div class="section-head research-head">
           <div>
             <h2 id="research-title">研究成果</h2>
-            <p>从 T 细胞抗原识别到肿瘤微环境，以下是我参与的几项研究。</p>
+            <p>我的研究聚焦全人源 TCR 的发现和 T 细胞功能的调控。</p>
           </div>
           <a class="text-link" href="https://orcid.org/0000-0002-6067-8820" rel="me">完整 ORCID 档案</a>
         </div>
-        <article class="feature">
-          <div class="feature-copy">
-            <p class="publication-meta"><i>Biomedical Technology</i><span>2025</span></p>
-            <h3>用免疫肽组学研究<br class="desktop-break"> CD4<sup>+</sup> T 细胞的抗原识别</h3>
-            <p>这项研究建立了面向不同 MHC II 等位基因的高通量免疫肽组学平台，用于表征抗原特异性的 CD4<sup>+</sup> T 细胞。</p>
-            <a class="pill pill-white" href="https://doi.org/10.1016/j.bmt.2025.100112">阅读论文</a>
-          </div>
-          <div class="feature-visual" aria-hidden="true">
-            <span class="orbit orbit-outer"></span>
-            <span class="orbit orbit-inner"></span>
-            <span class="orbit orbit-core"></span>
-            <span class="orbit-node node-one"></span>
-            <span class="orbit-node node-two"></span>
-            <span class="orbit-node node-three"></span>
-            <span class="feature-mark">CD4<sup>+</sup></span>
-          </div>
-        </article>
-        <div class="papers" aria-label="其他论文">
+        <div class="research-projects">
+          <article class="research-card">
+            <h3>基于人源化小鼠的全人源 TCR 发现平台</h3>
+            <p>开发用于发现全人源 T 细胞受体（TCR）的平台，寻找能够识别目标抗原的候选受体。</p>
+            <div class="research-orbit" aria-hidden="true"><span>TCR</span></div>
+          </article>
+          <article class="research-card research-card-screen">
+            <h3>用 CRISPR–Cas9 筛选 T 细胞负调控基因</h3>
+            <p>通过功能筛选寻找限制 T 细胞活性与功能的基因，研究它们在免疫调控中的作用。</p>
+            <div class="research-orbit" aria-hidden="true"><span>Cas9</span></div>
+          </article>
+        </div>
+        <section class="papers" aria-labelledby="papers-title">
+          <h3 id="papers-title">代表论文</h3>
           <article class="paper">
             <p class="publication-meta"><i>Advanced Science</i><span>2026</span></p>
-            <h3><a href="https://doi.org/10.1002/advs.202524189" lang="en">Optimization of B Cell Responses in Human Immune System Mice Through Organoid Based Screening</a></h3>
+            <h4><a href="https://doi.org/10.1002/advs.202524189" lang="en">Optimization of B Cell Responses in Human Immune System Mice Through Organoid Based Screening</a></h4>
+          </article>
+          <article class="paper">
+            <p class="publication-meta"><i>Biomedical Technology</i><span>2025</span></p>
+            <h4><a href="https://doi.org/10.1016/j.bmt.2025.100112" lang="en">A high-throughput immunopeptidome platform for MHC II alleles to characterize antigen-specific CD4+ T cells</a></h4>
           </article>
           <article class="paper">
             <p class="publication-meta"><i>Cancer Cell</i><span>2025</span></p>
-            <h3><a href="https://doi.org/10.1016/j.ccell.2024.12.006" lang="en">Infiltrating plasma cells maintain glioblastoma stem cells through IgG-Tumor binding</a></h3>
+            <h4><a href="https://doi.org/10.1016/j.ccell.2024.12.006" lang="en">Infiltrating plasma cells maintain glioblastoma stem cells through IgG-Tumor binding</a></h4>
           </article>
           <article class="paper">
             <p class="publication-meta"><i>Nature Communications</i><span>2023</span></p>
-            <h3><a href="https://doi.org/10.1038/s41467-023-40303-z" lang="en">Complementarity-determining region clustering may cause CAR-T cell dysfunction</a></h3>
+            <h4><a href="https://doi.org/10.1038/s41467-023-40303-z" lang="en">Complementarity-determining region clustering may cause CAR-T cell dysfunction</a></h4>
           </article>
-        </div>
+        </section>
       </div>
     </section>
 
