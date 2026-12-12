@@ -210,7 +210,7 @@ sup { font-size: .56em; }
 .gallery-card h3 { max-width: 14em; }
 .interest-card .interest-cta { margin-top: 6px; color: #211833; background: #f6f1ff; }
 .interest-card:hover .interest-cta { background: #ded2fc; }
-.code-card { aspect-ratio: 4 / 3; }
+.code-card { width: 100%; aspect-ratio: 4 / 3; }
 .code-card::after { background: linear-gradient(180deg, transparent 32%, rgb(13 16 31 / 32%) 51%, rgb(13 16 31 / 90%) 81%, #0d101f); }
 .code-card p { max-width: 26em; color: #eeeaf4; }
 .code-card .interest-cta { margin-top: 14px; }
@@ -248,6 +248,7 @@ sup { font-size: .56em; }
   .hero { min-height: 650px; }
   .section { padding-block: 65px; }
   .timeline { gap: 19px; }
+  .code-card::after { background: linear-gradient(180deg, transparent 22%, rgb(13 16 31 / 72%) 45%, #0d101f 96%); }
   .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 620px) {
